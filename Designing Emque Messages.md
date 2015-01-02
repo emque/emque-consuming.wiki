@@ -11,6 +11,9 @@ All of this means that the messages themselves are in-line with what is defined 
 
 With an Event Message, the contents are typically less-important as in other types of messages, just the event itself is sometimes enough for Observers/Subscribers/Consumers to act.
 
-But, practically speaking
+But, practically speaking, including some details of the event is required for consumers to process, and some details, if included in the message, can improve consumer efficiency if it doesn't have to look more information up.
 
 ## Design Tips
+* Keep messages small
+* Always include properties that consumers have to know to process the event
+* Only include details that most consumers will use
