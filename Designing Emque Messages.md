@@ -3,7 +3,7 @@ Emque can be described by a number of software design buzzwords:
 * is event-driven 
 * Emque Consuming services/consumers implement the Observer pattern
 * messages are broadcast using the Publish-subscribe (PubSub) pattern
-* uses messages to communicate between publishers/producers (Emque Producing) and consumers (Emque Consuming)
+* uses messages to communicate between publishers/producers ([Emque Producing](https://github.com/teamsnap/emque-producing)) and consumers ([Emque Consuming](https://github.com/teamsnap/emque-consuming))
 
 All of this means that the messages themselves are in-line with what is defined as an [Event Message](http://www.eaipatterns.com/EventMessage.html) by Hohpe & Woolf.
 
