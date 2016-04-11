@@ -2,3 +2,6 @@
 - Middleware
 - Bunny Version Update
 - Automatic Retries
+- Common data model (Virtus::Model or Virtus::ValueObject)
+- Routing based on topic & metadata in headers
+- Common DSL spec to facilitate cross-language support
