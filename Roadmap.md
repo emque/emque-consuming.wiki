@@ -1,7 +1,21 @@
 - Gem Versions
-- Middleware
-- Bunny Version Update
-- Automatic Retries
+  - Bump existing to 1.0.0
+  - middleware to 1.1.0
+- (1.1.0) Middleware (Dan)
+  - PR review (Ryan)
+- (1.2.0) Bunny Version Update (Dan)
+- (1.2.1) New project cleanup (Dan)
 - Common data model (Virtus::Model or Virtus::ValueObject)
+  - no change in consuming
+- Automatic Retries (TeamSnap)
+  - handle automatic while still allowing manual review
+  - possible route configuration option
+  - trigger the manual retry (emque web)
+- Common DSL spec to facilitate cross-language support (Dan)
+- Emque Web (Dan)
+   - manual retry
+   - message counts
+   - general improvements
+   - slackbot app?
 - Routing based on topic & metadata in headers
-- Common DSL spec to facilitate cross-language support
+
