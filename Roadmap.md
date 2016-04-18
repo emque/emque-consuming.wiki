@@ -1,11 +1,12 @@
 - <s>Gem Versions</s>
-  - <s>Bump existing to 1.0.0</s>
+  - <s>Bump existing to 1.0.0 / Bunny Version Update</s>
   - <s>middleware to 1.1.0</s>
 - <s>(1.1.0) Middleware (Dan)</s>
   - <s>PR review (Ryan)</s>
-- (1.1.1) Log level adjustments (Dan)
-- (1.2.0) Bunny Version Update (Dan)
-- (1.2.1) New project cleanup (Dan)
+- <s>(1.1.1) Log level adjustments (Dan)</s>
+- (1.2.0) Celluloid 0.17 (Dan)
+- (1.2.1) Startup & shutdown hooks `before_load` `after_load` `before_shutdown` (Dan)
+- (1.2.2) New project cleanup (Dan)
 - Common data model (Virtus::Model or Virtus::ValueObject)
   - no change in consuming
 - Automatic Retries (TeamSnap)
