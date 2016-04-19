@@ -4,7 +4,7 @@
 - <s>(1.1.0) Middleware (Dan)</s>
   - <s>PR review (Ryan)</s>
 - <s>(1.1.1) Log level adjustments (Dan)</s>
-- (1.2.0) Celluloid 0.17 (Dan)
+- (1.2.0) Celluloid 0.17 (Dan) https://github.com/emque/emque-consuming/tree/1.2.0-celluloid-upgrade
 - (1.2.1) Startup & shutdown hooks `before_load` `after_load` `before_shutdown` (Dan)
 - (1.2.2) New project cleanup (Dan)
 - Common data model (Virtus::Model or Virtus::ValueObject)
